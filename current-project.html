@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Current Project | Suzanne Cottrell - Poet &amp; Writer</title>
+  <meta name="description" content="Discover Suzanne Cottrell's forthcoming collection Suspended Silence (Kelsay Books, 2027) and ongoing nature writing projects in North Carolina.">
+  <style>
+    /* MASTER PALETTE & TYPOGRAPHY */
+    :root {
+      --paper: #e8e1cf;
+      --card: #ffffff;
+      --card-alt: #f4efe2;
+      --forest: #1b3323;
+      --forest-dark: #14281b;
+      --forest-deep: #0e1c13;
+      --teal: #1b4d4a;
+      --emerald: #1e6f52;
+      --turquoise: #2e8c8a;
+      --turquoise-light: #9fd6cf;
+      --gold: #c29d4c;
+      --text: #1c2b21;
+      --text-muted: #415447;
+      --border: #cdbe9e;
+      --border-light: #ded4bc;
+      --shadow: 0 4px 18px rgba(26, 46, 33, 0.08);
+      --shadow-hover: 0 8px 26px rgba(26, 46, 33, 0.14);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 1.15rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s ease;
+    }
+
+    a:hover, a:focus {
+      color: var(--emerald);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* HEADER & SINGLE-LANE FLAT NAVBAR */
+    header {
+      background-color: var(--forest);
+      color: #ffffff;
+      border-bottom: 2px solid var(--turquoise);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 990px) {
+      .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .turtle-icon {
+      width: 34px;
+      height: 34px;
+      fill: none;
+      stroke: var(--turquoise-light);
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.5rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+
+    .brand-subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--turquoise-light);
+      margin-top: 0.2rem;
+    }
+
+    /* EXACT FLAT NAVIGATION */
+    nav {
+      width: 100%;
+    }
+
+    @media (min-width: 990px) {
+      nav {
+        width: auto;
+      }
+    }
+
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.35rem 1.25rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #e5ede8;
+      text-decoration: none;
+      padding: 0.35rem 0.1rem;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .nav-link:hover, .nav-link:focus {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .nav-link.current {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .nav-link.current::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--turquoise);
+    }
+
+    /* MAIN CONTAINER */
+    main {
+      flex: 1;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* PAGE HERO */
+    .page-hero {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem 2rem;
+      margin-bottom: 2.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .page-kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      color: var(--forest);
+      margin-bottom: 0.85rem;
+      font-weight: normal;
+      line-height: 1.2;
+    }
+
+    .hero-lead {
+      font-size: 1.22rem;
+      color: var(--text-muted);
+      max-width: 920px;
+    }
+
+    /* FEATURED PROJECT SHOWCASE */
+    .project-feature {
+      background: linear-gradient(135deg, var(--forest), var(--teal));
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: var(--shadow);
+      border-left: 6px solid var(--turquoise-light);
+    }
+
+    .feature-badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.15);
+      color: var(--turquoise-light);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.8rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .feature-title {
+      font-size: 2rem;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+      font-weight: normal;
+    }
+
+    .feature-publisher {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.05rem;
+      color: var(--turquoise-light);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .feature-body {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: #e5ede8;
+      max-width: 900px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* SECTION TITLES */
+    .section-title-wrap {
+      margin: 3.5rem 0 1.5rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .section-heading {
+      font-size: 1.75rem;
+      color: var(--forest);
+      font-weight: normal;
+    }
+
+    .section-tagline {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* THEMATIC STUDY GRID */
+    .studies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.75rem;
+      margin-bottom: 3rem;
+    }
+
+    .study-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .study-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .study-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 4px;
+      background-color: var(--paper);
+    }
+
+    .study-title {
+      font-size: 1.25rem;
+      color: var(--forest);
+      font-weight: bold;
+      margin-top: 1rem;
+      margin-bottom: 0.45rem;
+      line-height: 1.3;
+    }
+
+    .study-caption {
+      font-size: 0.98rem;
+      color: var(--text);
+      line-height: 1.5;
+      margin-bottom: 0.75rem;
+      flex-grow: 1;
+    }
+
+    .study-credit {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      color: var(--teal);
+      font-weight: 600;
+      padding-top: 0.6rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* PROCESS CONTENT CARD */
+    .process-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      box-shadow: var(--shadow);
+      margin-top: 1.5rem;
+    }
+
+    .process-lead {
+      font-size: 1.2rem;
+      color: var(--forest);
+      margin-bottom: 1.25rem;
+      line-height: 1.55;
+    }
+
+    .process-text {
+      font-size: 1.05rem;
+      color: var(--text);
+      line-height: 1.65;
+      margin-bottom: 1.25rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--forest);
+      color: #e5ede8;
+      border-top: 2px solid var(--turquoise);
+      padding: 3.5rem 1.5rem 2rem;
+      margin-top: auto;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    @media (min-width: 600px) {
+      .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .footer-container {
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      }
+    }
+
+    .footer-col h3, .footer-col h4 {
+      color: #ffffff;
+      font-size: 1.25rem;
+      margin-bottom: 1.1rem;
+      font-weight: normal;
+    }
+
+    .footer-col h4 {
+      font-size: 1.15rem;
+    }
+
+    .footer-desc {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #d1ded7;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-links a {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      color: #d1ded7;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover, .footer-links a:focus {
+      color: var(--turquoise-light);
+      text-decoration: underline;
+    }
+
+    .social-link-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .social-icon {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 2.5rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      color: #a3b8ad;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER & SINGLE-LANE FLAT NAVIGATION -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand" aria-label="Suzanne Cottrell Home">
+        <svg class="turtle-icon" viewBox="0 0 36 36" aria-hidden="true">
+          <ellipse cx="18" cy="6.5" rx="3" ry="3.5" />
+          <path d="M18 10 C11.5 10 9 15 9 22 C9 28 12.5 30 18 30 C23.5 30 27 28 27 22 C27 15 24.5 10 18 10 Z" />
+          <path d="M18 10 v 20" />
+          <path d="M12 16 h 12" />
+          <path d="M11 23 h 14" />
+          <path d="M10 13 C5.5 12 4 15 8 18" />
+          <path d="M26 13 C30.5 12 32 15 28 18" />
+          <path d="M11 26 C7.5 29 9 32 13 29.5" />
+          <path d="M25 26 C28.5 29 27 32 23 29.5" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">Suzanne Cottrell</span>
+          <span class="brand-subtitle">POET &amp; WRITER</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="books.html" class="nav-link">Books</a></li>
+          <li><a href="writing.html" class="nav-link">Writing</a></li>
+          <li><a href="current-project.html" class="nav-link current" aria-current="page">Current Project</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="honors.html" class="nav-link">Honors</a></li>
+          <li><a href="media.html" class="nav-link">Media</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <p class="page-kicker">Works in Progress</p>
+      <h1>Current Writing Projects &amp; Field Studies</h1>
+      <p class="hero-lead">
+        An inside look at Suzanne Cottrell's forthcoming poetry collection, <em>Suspended Silence</em>, alongside ongoing field observations, seasonal reflections, and conservation writing.
+      </p>
+    </div>
+
+    <!-- FEATURED BOOK SHOWCASE -->
+    <div class="project-feature">
+      <span class="feature-badge">Forthcoming Book &bull; 2027</span>
+      <h2 class="feature-title">Suspended Silence</h2>
+      <p class="feature-publisher">Full-Length Poetry Collection &bull; Kelsay Books</p>
+      <p class="feature-body">
+        <em>Suspended Silence</em> gathers poems observing the stillness found in natural landscapes: the hushed woods after snowfall, the pause between bird calls at dawn, the quiet persistence of forest growth, and personal reflections on memory and patience. The collection brings together new work with award-winning pieces developed across years of woodland walking.
+      </p>
+      <p style="font-size: 0.95rem; color: var(--turquoise-light); font-style: italic;">
+        Publication updates, sample poems, and launch notices will be shared on Suzanne's <a href="https://suzannecottrell1.substack.com" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: underline;">Substack newsletter</a>.
+      </p>
+    </div>
+
+    <!-- SECTION 1: THEMATIC INSPIRATIONS & LANDSCAPES -->
+    <div class="section-title-wrap">
+      <h2 class="section-heading">Landscape Studies &amp; Living Inspirations</h2>
+      <span class="section-tagline">Places &amp; Creatures Guiding Current Manuscripts</span>
+    </div>
+
+    <div class="studies-grid">
+
+      <!-- Study 1: Persimmon Tree Bark -->
+      <article class="study-card">
+        <div>
+          <img src="Persimmon tree bark.jpg" alt="Intricate rectangular blocks of dark persimmon tree bark" class="study-img">
+          <h3 class="study-title">Ancient Roots &amp; Woodland Textures</h3>
+          <p class="study-caption">
+            Persimmon tree bark with its distinctive block patterns, providing regular sensory inspiration for poems on aging, deep roots, and forest quiet.
+          </p>
+        </div>
+        <p class="study-credit">Photo by Suzanne Cottrell</p>
+      </article>
+
+      <!-- Study 2: Jonathan Creek -->
+      <article class="study-card">
+        <div>
+          <img src="Jonathan Creek near Maggie Valley, NC, taken by Suzanne Cottrell.jpg" alt="Rushing clear waters of Jonathan Creek near Maggie Valley, North Carolina" class="study-img">
+          <h3 class="study-title">Mountain Cascades &amp; Trails</h3>
+          <p class="study-caption">
+            Jonathan Creek near Maggie Valley, NC: cold mountain waters flowing over smooth river stone, inspiring verse on motion, endurance, and quiet retreat.
+          </p>
+        </div>
+        <p class="study-credit">Photo by Suzanne Cottrell</p>
+      </article>
+
+      <!-- Study 3: Loblolly Pine Bark -->
+      <article class="study-card">
+        <div>
+          <img src="Loblolly pine tree bark.jpg" alt="Close-up textured pattern of Loblolly pine bark in a North Carolina woodland" class="study-img">
+          <h3 class="study-title">Bark Patterns &amp; Native Flora</h3>
+          <p class="study-caption">
+            Loblolly pine bark with deep ridges and protective layers, grounding Suzanne's poems on arboreal defense, natural resilience, and deep forest history.
+          </p>
+        </div>
+        <p class="study-credit">Photo by Suzanne Cottrell</p>
+      </article>
+
+      <!-- Study 4: Gulf Fritillary Butterfly -->
+      <article class="study-card">
+        <div>
+          <img src="Orange Fruitilliary butterfly.jpg" alt="An orange Gulf Fritillary butterfly feeding on purple blossoms" class="study-img">
+          <h3 class="study-title">Backyard Biodiversity</h3>
+          <p class="study-caption">
+            An orange Gulf Fritillary butterfly on a purple butterfly bush blossom, reflecting ongoing micro-studies of pollinators and garden life.
+          </p>
+        </div>
+        <p class="study-credit">Photo by Suzanne Cottrell</p>
+      </article>
+
+    </div>
+
+    <!-- SECTION 2: WRITING PROCESS & FIELD OBSERVATIONS -->
+    <div class="section-title-wrap">
+      <h2 class="section-heading">Writing Process &amp; Field Notebooks</h2>
+      <span class="section-tagline">From Outdoor Walks to Finished Poems</span>
+    </div>
+
+    <div class="process-card">
+      <p class="process-lead">
+        "Every poem begins outside with open eyes, quiet feet, and a willingness to stop and wait."
+      </p>
+      <p class="process-text">
+        Suzanne's drafting process begins during her daily rambles through North Carolina woods, creek beds, and garden trails. Armed with a pocket notebook, a pen, and a camera, she records sensory details: the texture of persimmon tree bark, the distinct scuttle of an eastern box turtle through dried oak leaves, or the angle of morning sunlight piercing pine branches.
+      </p>
+      <p class="process-text">
+        These field notes and reference photographs later inform drafts in traditional Japanese structures such as tanka and haiku, as well as longer free verse and sestinas. By pairing close photographic study with deliberate phrasing, Suzanne aims to evoke the emotional resonance of the wild without sentimentalizing its raw honesty.
+      </p>
+      <p class="process-text">
+        In addition to <em>Suspended Silence</em>, Suzanne continues to submit new poetry, flash fiction, and personal narratives to literary journals and anthologies. You can review her latest published work on the <a href="publications.html">Publications page</a> and explore award recognitions on the <a href="honors.html">Honors page</a>.
+      </p>
+    </div>
+
+  </main>
+
+  <!-- MATCHED 4-COLUMN FOOTER -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Col 1: About Suzanne -->
+      <div class="footer-col">
+        <h3>Suzanne Cottrell</h3>
+        <p class="footer-desc">
+          Poet and writer celebrating the natural world through poetry, fiction, personal narratives, and outdoor photography.
+        </p>
+      </div>
+
+      <!-- Col 2: Explore -->
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="writing.html">Writing</a></li>
+          <li><a href="honors.html">Honors</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Site -->
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul class="footer-links">
+          <li><a href="current-project.html">Current Project</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Connect -->
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li>
+            <a href="https://suzannecottrell1.substack.com" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
+              <span>Substack</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/suzanne-cottrell-34158b6a/" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.amazon.com/author/suzannesuzyberrycottrell" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M13.958 10.09c0 1.272-.058 2.342-.72 3.442-.516.852-1.277 1.393-2.124 1.393-1.156 0-1.636-.883-1.636-2.181 0-2.563 2.025-3.023 4.48-3.023v.369zm3.174 7.234c-.244-.22-.387-.552-.387-.89v-6.305c0-1.666-.312-2.923-1.282-3.832-1.01-.947-2.482-1.341-4.04-1.341-2.613 0-4.992 1.135-5.642 3.195-.12.38.077.728.468.82l2.25.534c.328.077.625-.138.742-.428.406-.994 1.258-1.574 2.298-1.574.673 0 1.342.274 1.722.757.412.524.483 1.23.483 2.016v.402c-2.82.164-5.83.754-5.83 4.218 0 2.217 1.385 3.528 3.327 3.528 1.83 0 2.89-.684 3.73-2.028v1.39c0 .34.195.646.502.784l2.122.956c.324.146.685-.018.795-.347l.115-.348-.772-.346zm-2.036 3.61c-4.486 3.303-10.998 1.77-14.73-.89-.286-.204-.047-.522.28-.363 3.633 1.748 9.535 2.502 13.978-.71.472-.342.92.176.472.52z"/></svg>
+              <span>Amazon</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/slbc.ottrell/" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <span>Instagram</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suzanne Cottrell. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

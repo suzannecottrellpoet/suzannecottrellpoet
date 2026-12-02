@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature &amp; Wildlife Photo Gallery | Suzanne Cottrell</title>
+  <meta name="description" content="Explore outdoor nature, botanical studies, wildlife encounters, and North Carolina landscapes photographed by Suzanne Cottrell and family.">
+  <style>
+    /* MASTER PALETTE & TYPOGRAPHY */
+    :root {
+      --paper: #e8e1cf;
+      --card: #ffffff;
+      --card-alt: #f4efe2;
+      --forest: #1b3323;
+      --forest-dark: #14281b;
+      --forest-deep: #0e1c13;
+      --teal: #1b4d4a;
+      --emerald: #1e6f52;
+      --turquoise: #2e8c8a;
+      --turquoise-light: #9fd6cf;
+      --gold: #c29d4c;
+      --text: #1c2b21;
+      --text-muted: #415447;
+      --border: #cdbe9e;
+      --border-light: #ded4bc;
+      --shadow: 0 4px 18px rgba(26, 46, 33, 0.08);
+      --shadow-hover: 0 8px 26px rgba(26, 46, 33, 0.14);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 1.15rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s ease;
+    }
+
+    a:hover, a:focus {
+      color: var(--emerald);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* HEADER & SINGLE-LANE FLAT NAVBAR */
+    header {
+      background-color: var(--forest);
+      color: #ffffff;
+      border-bottom: 2px solid var(--turquoise);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 990px) {
+      .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .turtle-icon {
+      width: 34px;
+      height: 34px;
+      fill: none;
+      stroke: var(--turquoise-light);
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.5rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+
+    .brand-subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--turquoise-light);
+      margin-top: 0.2rem;
+    }
+
+    /* EXACT FLAT NAVIGATION */
+    nav {
+      width: 100%;
+    }
+
+    @media (min-width: 990px) {
+      nav {
+        width: auto;
+      }
+    }
+
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.35rem 1.25rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #e5ede8;
+      text-decoration: none;
+      padding: 0.35rem 0.1rem;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .nav-link:hover, .nav-link:focus {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .nav-link.current {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .nav-link.current::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--turquoise);
+    }
+
+    /* MAIN CONTAINER */
+    main {
+      flex: 1;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* PAGE HERO */
+    .page-hero {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem 2rem;
+      margin-bottom: 2.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .page-kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      color: var(--forest);
+      margin-bottom: 0.85rem;
+      font-weight: normal;
+      line-height: 1.2;
+    }
+
+    .hero-lead {
+      font-size: 1.22rem;
+      color: var(--text-muted);
+      max-width: 920px;
+    }
+
+    /* FILTER TABS */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .filter-btn {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--forest);
+      background-color: var(--card-alt);
+      border: 1px solid var(--border);
+      padding: 0.45rem 1rem;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover, .filter-btn:focus {
+      background-color: #ffffff;
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .filter-btn.active {
+      background-color: var(--forest);
+      color: #ffffff;
+      border-color: var(--forest);
+    }
+
+    /* GALLERY GRID */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+      margin-top: 2rem;
+    }
+
+    .gallery-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .gallery-img-wrap {
+      width: 100%;
+      height: 250px;
+      overflow: hidden;
+      border-radius: 4px;
+      background-color: var(--paper);
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-card:hover .gallery-img {
+      transform: scale(1.03);
+    }
+
+    .gallery-info {
+      padding-top: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .gallery-title {
+      font-size: 1.15rem;
+      color: var(--forest);
+      font-weight: bold;
+      line-height: 1.3;
+      margin-bottom: 0.35rem;
+    }
+
+    .gallery-credit {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      color: var(--teal);
+      font-weight: 600;
+      margin-top: 0.4rem;
+    }
+
+    /* LIGHTBOX MODAL */
+    .lightbox-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(18, 32, 23, 0.92);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+    }
+
+    .lightbox-modal.active {
+      display: flex;
+    }
+
+    .lightbox-content {
+      max-width: 900px;
+      width: 100%;
+      background-color: var(--card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      background-color: #0e1c13;
+    }
+
+    .lightbox-details {
+      padding: 1.25rem 1.75rem;
+      background-color: var(--card);
+    }
+
+    .lightbox-title {
+      font-size: 1.3rem;
+      color: var(--forest);
+      margin-bottom: 0.25rem;
+    }
+
+    .lightbox-credit {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background-color: var(--forest);
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      transition: background-color 0.2s ease;
+    }
+
+    .lightbox-close:hover {
+      background-color: var(--emerald);
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--forest);
+      color: #e5ede8;
+      border-top: 2px solid var(--turquoise);
+      padding: 3.5rem 1.5rem 2rem;
+      margin-top: auto;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    @media (min-width: 600px) {
+      .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .footer-container {
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      }
+    }
+
+    .footer-col h3, .footer-col h4 {
+      color: #ffffff;
+      font-size: 1.25rem;
+      margin-bottom: 1.1rem;
+      font-weight: normal;
+    }
+
+    .footer-col h4 {
+      font-size: 1.15rem;
+    }
+
+    .footer-desc {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #d1ded7;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-links a {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      color: #d1ded7;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover, .footer-links a:focus {
+      color: var(--turquoise-light);
+      text-decoration: underline;
+    }
+
+    .social-link-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .social-icon {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 2.5rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      color: #a3b8ad;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER & SINGLE-LANE FLAT NAVIGATION -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand" aria-label="Suzanne Cottrell Home">
+        <svg class="turtle-icon" viewBox="0 0 36 36" aria-hidden="true">
+          <ellipse cx="18" cy="6.5" rx="3" ry="3.5" />
+          <path d="M18 10 C11.5 10 9 15 9 22 C9 28 12.5 30 18 30 C23.5 30 27 28 27 22 C27 15 24.5 10 18 10 Z" />
+          <path d="M18 10 v 20" />
+          <path d="M12 16 h 12" />
+          <path d="M11 23 h 14" />
+          <path d="M10 13 C5.5 12 4 15 8 18" />
+          <path d="M26 13 C30.5 12 32 15 28 18" />
+          <path d="M11 26 C7.5 29 9 32 13 29.5" />
+          <path d="M25 26 C28.5 29 27 32 23 29.5" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">Suzanne Cottrell</span>
+          <span class="brand-subtitle">POET &amp; WRITER</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="books.html" class="nav-link">Books</a></li>
+          <li><a href="writing.html" class="nav-link">Writing</a></li>
+          <li><a href="current-project.html" class="nav-link">Current Project</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="honors.html" class="nav-link">Honors</a></li>
+          <li><a href="media.html" class="nav-link">Media</a></li>
+          <li><a href="gallery.html" class="nav-link current" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <p class="page-kicker">Visual Inspirations &amp; Field Studies</p>
+      <h1>Nature &amp; Wildlife Photo Gallery</h1>
+      <p class="hero-lead">
+        A visual journal of native wildlife, garden blossoms, woodland patterns, and North Carolina landscapes captured during outdoor rambles. Click any image to view in detail.
+      </p>
+
+      <!-- FILTER TABS -->
+      <div class="filter-bar" role="tablist" aria-label="Photo Categories">
+        <button class="filter-btn active" data-filter="all">All Photographs</button>
+        <button class="filter-btn" data-filter="fauna">Wildlife &amp; Fauna</button>
+        <button class="filter-btn" data-filter="flora">Flora &amp; Blooms</button>
+        <button class="filter-btn" data-filter="landscape">Landscapes &amp; Seasons</button>
+      </div>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <div class="gallery-grid" id="galleryContainer">
+
+      <!-- ==================== FAUNA ==================== -->
+
+      <!-- Turkey Vulture -->
+      <article class="gallery-card" data-category="fauna" data-img="A turkey vulture, drying his wings,in the horaltic pose, taken by Suzanne Cottrell.jpg" data-title="Turkey Vulture in Horaltic Pose" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A turkey vulture, drying his wings,in the horaltic pose, taken by Suzanne Cottrell.jpg.png" alt="A turkey vulture drying its wings in the horaltic pose" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Turkey Vulture Drying Wings</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- American Toad -->
+      <article class="gallery-card" data-category="fauna" data-img="An American toad.jpg" data-title="American Toad" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="An American toad.jpg" alt="An American toad resting on natural soil" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">American Toad</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Opossum -->
+      <article class="gallery-card" data-category="fauna" data-img="An opossum, taken by Sara Cottrell Anderson.jpg" data-title="Virginia Opossum" data-credit="Photo by Sara Cottrell Anderson">
+        <div class="gallery-img-wrap">
+          <img src="An opossum, taken by Sara Cottrell Anderson.jpg" alt="A Virginia opossum in outdoor foliage" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Virginia Opossum</h2>
+          <p class="gallery-credit">Photo by Sara Cottrell Anderson</p>
+        </div>
+      </article>
+
+      <!-- Five-Lined Skink -->
+      <article class="gallery-card" data-category="fauna" data-img="A common five-line skink on our porch, taken by Suzanne Cottrell.jpg" data-title="Five-Lined Skink on Porch" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A common five-line skink on our porch, taken by Suzanne Cottrell.jpg" alt="A common five-lined skink sunning on a porch" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Five-Lined Skink</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Green Snake -->
+      <article class="gallery-card" data-category="fauna" data-img="A green snake on the edge of our NC rural road, taken by Suzanne Cottrell.jpg" data-title="Smooth Green Snake" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A green snake on the edge of our NC rural road, taken by Suzanne Cottrell.jpg" alt="A slender green snake along a rural roadside" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Smooth Green Snake</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Red-spotted Newt -->
+      <article class="gallery-card" data-category="fauna" data-img="A newt on our NC rural road, taken by Suzanne Cottrell.jpg" data-title="Eastern Red-Spotted Newt" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A newt on our NC rural road, taken by Suzanne Cottrell (1).jpg" alt="An orange-red newt crawling across a rural lane" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Eastern Red-Spotted Newt</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Squirrel on Fence Rail -->
+      <article class="gallery-card" data-category="fauna" data-img="a squirrel laid out on our fence rail on a very hot day, 2026.jpg" data-title="Squirrel Resting on Fence Rail" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="a squirrel laid out on our fence rail on a very hot day, 2026.jpg" alt="A gray squirrel resting flat on a wooden fence rail on a warm summer day" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Squirrel on Fence Rail</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Pizza Squirrel -->
+      <article class="gallery-card" data-category="fauna" data-img="Squirrel eating a slice of pizza, taken by Sara Cottrell Anderson, Raleigh, NC.webp" data-title="Squirrel with Pizza Slice" data-credit="Photo by Sara Cottrell Anderson (Raleigh, NC)">
+        <div class="gallery-img-wrap">
+          <img src="Squirrel eating a slice of pizza, taken by Sara Cottrell Anderson, Raleigh, NC.webp" alt="An urban squirrel enjoying a slice of pizza in Raleigh, North Carolina" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Urban Wildlife: Pizza Squirrel</h2>
+          <p class="gallery-credit">Photo by Sara Cottrell Anderson (Raleigh, NC)</p>
+        </div>
+      </article>
+
+      <!-- Snail -->
+      <article class="gallery-card" data-category="fauna" data-img="A snail on our NC rural road, taken by Suzanne Cottrell.jpg" data-title="Snail on Rural Road" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A snail on our NC rural road, taken by Suzanne Cottrell.jpg" alt="A land snail slowly moving along a rural road" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Snail on Forest Edge</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Cicada Exoskeleton -->
+      <article class="gallery-card" data-category="fauna" data-img="The exoskeleton of a cicada in our driveway, taken by Suzanne Cottrell.jpg" data-title="Cicada Exoskeleton" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="The exoskeleton of a cicada in our driveway, taken by Suzanne Cottrell.jpg" alt="A molted cicada exoskeleton clinging to the ground" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Cicada Exoskeleton</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Damselfly -->
+      <article class="gallery-card" data-category="fauna" data-img="Damselfy, taken by Suzanne Cottrell.webp" data-title="Damselfly on Green Foliage" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Damselfy, taken by Suzanne Cottrell.webp" alt="A delicate damselfly perched on plant leaves" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Damselfly</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Groundhog Hole -->
+      <article class="gallery-card" data-category="fauna" data-img="A hole dug by a groundhog under our front porch, taken by Suzanne Cottrell.jpg" data-title="Groundhog Burrow" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A hole dug by a groundhog under our front porch, taken by Suzanne Cottrell.jpg" alt="A deep burrow dug by a groundhog" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Groundhog Burrow</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- ==================== FLORA ==================== -->
+
+      <!-- Lenten Rose -->
+      <article class="gallery-card" data-category="flora" data-img="A lenten rose under our cedar tree, taken by Suzanne Cottrell.jpg" data-title="Lenten Rose under Cedar Tree" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A lenten rose under our cedar tree, taken by Suzanne Cottrell.jpg" alt="Lenten rose blossoms blooming beneath a cedar tree" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Lenten Rose</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Trumpet Vine -->
+      <article class="gallery-card" data-category="flora" data-img="Orange Tumpet Vine Blossoms, taken by Suzanne Cottrell.jpg" data-title="Orange Trumpet Vine Blossoms" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Orange Tumpet Vine Blossoms, taken by Suzanne Cottrell.jpg" alt="Vibrant orange trumpet vine blossoms" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Orange Trumpet Vine Blossoms</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Dragon's Breath Celosia -->
+      <article class="gallery-card" data-category="flora" data-img="Dragon's Breath in our front raised flower bed, taken by Suzanne Cottrell.jpg" data-title="Dragon's Breath Celosia" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Dragon's Breath in our front raised flower bed, taken by Suzanne Cottrell.jpg" alt="Bright red Dragon's Breath celosia in a raised garden bed" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Dragon's Breath Celosia</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Oriental Poppy -->
+      <article class="gallery-card" data-category="flora" data-img="Orange oriental poppy bloom, taken by Suzanne Cottrell.PNG" data-title="Orange Oriental Poppy Bloom" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Orange oriental poppy bloom, taken by Suzanne Cottrell.PNG" alt="An orange oriental poppy bloom in full flower" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Orange Oriental Poppy</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Morning Glory -->
+      <article class="gallery-card" data-category="flora" data-img="A morning glory blossom, taken by Suzanne Cottrell.jpg" data-title="Morning Glory Blossom" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="A morning glory blossom, taken by Suzanne Cottrell.jpg" alt="A delicate morning glory flower blooming in early light" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Morning Glory Blossom</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Orange Daylilies -->
+      <article class="gallery-card" data-category="flora" data-img="Orange day lilies in our front flower bed, taken by Suzanne Cottrell.jpg" data-title="Orange Daylilies" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Orange day lilies in our front flower bed, taken by Suzanne Cottrell.jpg" alt="Orange daylilies blooming in garden sunlight" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Orange Daylilies</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Swallowtails on Azaleas -->
+      <article class="gallery-card" data-category="flora" data-img="Swallowtail butterflies on fuchsia azaleas.webp" data-title="Swallowtail Butterflies on Fuchsia Azaleas" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Swallowtail butterflies on fuchsia azaleas.webp" alt="Swallowtail butterflies nectaring on vibrant fuchsia azaleas" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Swallowtails on Fuchsia Azaleas</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Pink Water Lily -->
+      <article class="gallery-card" data-category="flora" data-img="Pink water lily blossom, taken by Suzanne Cottrell.jpg" data-title="Pink Water Lily Blossom" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Pink water lily blossom, taken by Suzanne Cottrell.jpg" alt="A pink water lily blossom floating on quiet pond water" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Pink Water Lily</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Dahlia with Insect -->
+      <article class="gallery-card" data-category="flora" data-img="Yellow, red-tipped Dahlia with a green insect.webp" data-title="Dahlia with Green Pollinator" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Yellow, red-tipped Dahlia with a green insect.webp" alt="A yellow and red-tipped dahlia blossom visited by a small insect" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Dahlia with Pollinator</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Persimmon Berries on Tree -->
+      <article class="gallery-card" data-category="flora" data-img="Ripened Persimmon Berries still on the tree.jpg" data-title="Ripened Persimmon Fruit" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Ripened Persimmon Berries still on the tree.jpg" alt="Ripened golden persimmon fruit hanging from autumn branches" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Ripened Persimmon Fruit</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Ripe Pokeberries -->
+      <article class="gallery-card" data-category="flora" data-img="Ripe poke berries, taken by Suzanne Cottrell.jpg" data-title="Ripe Pokeweed Berries" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Ripe poke berries, taken by Suzanne Cottrell.jpg" alt="Deep purple ripe pokeberries on bright magenta stems" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Ripe Pokeweed Berries</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Little Bluestem -->
+      <article class="gallery-card" data-category="flora" data-img="Little bluestem in our front field, taken by Suzanne Cottrell.jpg" data-title="Little Bluestem Field Grass" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Little bluestem in our front field, taken by Suzanne Cottrell.jpg" alt="Little bluestem native grass growing in a sunny meadow" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Little Bluestem Grass</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Spring Ginkgo Leaves -->
+      <article class="gallery-card" data-category="flora" data-img="Gingko leaves in the spring.webp" data-title="Spring Ginkgo Foliage" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Gingko leaves in the spring.webp" alt="Fresh green ginkgo leaves catching spring light" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Spring Ginkgo Foliage</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Witch's Butter Fungus -->
+      <article class="gallery-card" data-category="flora" data-img="Hydrated fungus, Witch's Butter, taken by Suzanne ottrell.webp" data-title="Witch's Butter Fungus" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Hydrated fungus, Witch's Butter, taken by Suzanne ottrell.webp" alt="Bright yellow jelly fungus known as Witch's Butter on decaying wood" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Witch's Butter Fungus</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- ==================== LANDSCAPES & SEASONS ==================== -->
+
+      <!-- Jonathan Creek -->
+      <article class="gallery-card" data-category="landscape" data-img="Jonathan Creek near Maggie Valley, NC, taken by Suzanne Cottrell.jpg" data-title="Jonathan Creek (Maggie Valley, NC)" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Jonathan Creek near Maggie Valley, NC, taken by Suzanne Cottrell.jpg" alt="Clear rushing mountain stream of Jonathan Creek near Maggie Valley, NC" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Jonathan Creek (Maggie Valley, NC)</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Mountain Stream Hendersonville -->
+      <article class="gallery-card" data-category="landscape" data-img="Mountain stream near Hendersonville, NC, May, 2022, taken by Suzanne Cottrell.jpeg" data-title="Mountain Stream (Hendersonville, NC)" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Mountain stream near Hendersonville, NC, May, 2022, taken by Suzanne Cottrell.jpeg" alt="Rushing rocky mountain stream in western North Carolina" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Mountain Stream (Hendersonville, NC)</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Hanging Rock Waterfalls -->
+      <article class="gallery-card" data-category="landscape" data-img="Waterfalls in Hanging Rock State Park, Danbury, NC, taken by Suzanne Cottrell.webp" data-title="Hanging Rock Waterfalls (Danbury, NC)" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Waterfalls in Hanging Rock State Park, Danbury, NC, taken by Suzanne Cottrell.webp" alt="Cascading waterfalls over stone ledges in Hanging Rock State Park, NC" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Hanging Rock Waterfalls</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- White Pines Nature Preserve -->
+      <article class="gallery-card" data-category="landscape" data-img="White Pines Nature Preserve, near Sandord, NC, May 29, 2022.jpeg" data-title="White Pines Nature Preserve (Sanford, NC)" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="White Pines Nature Preserve, near Sandord, NC, May 29, 2022.jpeg" alt="Shaded forest trails in White Pines Nature Preserve near Sanford, North Carolina" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">White Pines Nature Preserve</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Changing Autumn Leaves -->
+      <article class="gallery-card" data-category="landscape" data-img="Changing autumn leaves, our back woods, 2026, taken by Suzanne Cottrell.jpg" data-title="Changing Autumn Woods" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Changing autumn leaves, our back woods, 2026, taken by Suzanne Cottrell.jpg" alt="Rich gold, orange, and amber autumn leaves in a North Carolina woodland" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Changing Autumn Woods</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Snow Covered Tobacco Barn -->
+      <article class="gallery-card" data-category="landscape" data-img="Snow covered tobacco barn, taken by Suzanne Cottrell.jpg" data-title="Snow-Covered Tobacco Barn" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Snow covered tobacco barn, taken by Suzanne Cottrell.jpg" alt="Historic rustic tobacco barn standing quietly in fresh winter snow" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Snow-Covered Tobacco Barn</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Wintry Countryside Oxford NC -->
+      <article class="gallery-card" data-category="landscape" data-img="Our wintry front yard, near Oxford, NC, taken by Suzanne Cottrell.jpg" data-title="Wintry Countryside (Near Oxford, NC)" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="Our wintry front yard, near Oxford, NC, taken by Suzanne Cottrell.jpg" alt="Quiet winter landscape with snow dusting fields and bare trees near Oxford, NC" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Wintry Countryside</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+      <!-- Frozen Puddle -->
+      <article class="gallery-card" data-category="landscape" data-img="frozen puddle in our gravel driveway.webp" data-title="Frozen Driveway Puddle" data-credit="Photo by Suzanne Cottrell">
+        <div class="gallery-img-wrap">
+          <img src="frozen puddle in our gravel driveway.webp" alt="Intricate ice crystals and frost patterns across a frozen gravel puddle" class="gallery-img" loading="lazy">
+        </div>
+        <div class="gallery-info">
+          <h2 class="gallery-title">Ice Patterns in Frozen Driveway</h2>
+          <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+        </div>
+      </article>
+
+    </div>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <div class="lightbox-details">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-credit" id="lightboxCredit"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MATCHED 4-COLUMN FOOTER -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Col 1: About Suzanne -->
+      <div class="footer-col">
+        <h3>Suzanne Cottrell</h3>
+        <p class="footer-desc">
+          Poet and writer celebrating the natural world through poetry, fiction, personal narratives, and outdoor photography.
+        </p>
+      </div>
+
+      <!-- Col 2: Explore -->
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="writing.html">Writing</a></li>
+          <li><a href="honors.html">Honors</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Site -->
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul class="footer-links">
+          <li><a href="current-project.html">Current Project</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Connect -->
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li>
+            <a href="https://suzannecottrell1.substack.com" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
+              <span>Substack</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/suzanne-cottrell-34158b6a/" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.amazon.com/author/suzannesuzyberrycottrell" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M13.958 10.09c0 1.272-.058 2.342-.72 3.442-.516.852-1.277 1.393-2.124 1.393-1.156 0-1.636-.883-1.636-2.181 0-2.563 2.025-3.023 4.48-3.023v.369zm3.174 7.234c-.244-.22-.387-.552-.387-.89v-6.305c0-1.666-.312-2.923-1.282-3.832-1.01-.947-2.482-1.341-4.04-1.341-2.613 0-4.992 1.135-5.642 3.195-.12.38.077.728.468.82l2.25.534c.328.077.625-.138.742-.428.406-.994 1.258-1.574 2.298-1.574.673 0 1.342.274 1.722.757.412.524.483 1.23.483 2.016v.402c-2.82.164-5.83.754-5.83 4.218 0 2.217 1.385 3.528 3.327 3.528 1.83 0 2.89-.684 3.73-2.028v1.39c0 .34.195.646.502.784l2.122.956c.324.146.685-.018.795-.347l.115-.348-.772-.346zm-2.036 3.61c-4.486 3.303-10.998 1.77-14.73-.89-.286-.204-.047-.522.28-.363 3.633 1.748 9.535 2.502 13.978-.71.472-.342.92.176.472.52z"/></svg>
+              <span>Amazon</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/slbc.ottrell/" target="_blank" rel="noopener noreferrer" class="social-link-item">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <span>Instagram</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suzanne Cottrell. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- VANILLA JAVASCRIPT: FILTER & LIGHTBOX -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // 1. Category Filtering
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const cards = document.querySelectorAll(".gallery-card");
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener("click", function () {
+          filterBtns.forEach(b => b.classList.remove("active"));
+          this.classList.add("active");
+
+          const filter = this.getAttribute("data-filter");
+
+          cards.forEach(card => {
+            const category = card.getAttribute("data-category");
+            if (filter === "all" || category === filter) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // 2. Lightbox Modal
+      const modal = document.getElementById("lightboxModal");
+      const modalImg = document.getElementById("lightboxImg");
+      const modalTitle = document.getElementById("lightboxTitle");
+      const modalCredit = document.getElementById("lightboxCredit");
+      const closeBtn = document.getElementById("lightboxClose");
+
+      cards.forEach(card => {
+        card.addEventListener("click", function () {
+          const imgSrc = this.getAttribute("data-img");
+          const title = this.getAttribute("data-title");
+          const credit = this.getAttribute("data-credit");
+
+          modalImg.src = imgSrc;
+          modalImg.alt = title;
+          modalTitle.textContent = title;
+          modalCredit.textContent = credit;
+
+          modal.classList.add("active");
+          document.body.style.overflow = "hidden";
+        });
+      });
+
+      function closeModal() {
+        modal.classList.remove("active");
+        document.body.style.overflow = "auto";
+        modalImg.src = "";
+      }
+
+      closeBtn.addEventListener("click", closeModal);
+
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal.classList.contains("active")) {
+          closeModal();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
