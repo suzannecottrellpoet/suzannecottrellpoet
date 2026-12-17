@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature &amp; Wildlife Photo Gallery | Suzanne Cottrell - Poet &amp; Writer</title>
+  <meta name="description" content="Explore outdoor nature, botanical studies, wildlife encounters, and North Carolina landscapes photographed by Suzanne Cottrell and family.">
+  <style>
+    /* --------------------------------------------------
+       ROOT DESIGN TOKENS & HIGH-CONTRAST PALETTE
+    -------------------------------------------------- */
+    :root {
+      --forest-dark: #14281b;
+      --forest: #1b3323;
+      --teal: #1b4d4a;
+      --emerald: #1e6f52;
+      --turquoise: #2e8c8a;
+      --turquoise-light: #9fd6cf;
+      --turquoise-soft: #e3f2f0;
+      --bark: #4a3525;
+      --clay: #8c533e;
+      --ochre: #b58135;
+      --gold: #d4a373;
+      --paper: #e8e1cf;
+      --paper-light: #f3efe6;
+      --card: #ffffff;
+      --ink: #1e2421;
+      --ink-light: #445049;
+      --border: #d4ccb8;
+      --border-dark: #b8ad96;
+      --shadow: 0 10px 28px rgba(20, 40, 27, 0.09);
+      --shadow-hover: 0 14px 34px rgba(20, 40, 27, 0.16);
+      --font-serif: "Georgia", "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    /* --------------------------------------------------
+       RESET & BASE STYLES (NO HIDDEN REVEAL STATES)
+    -------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1.15rem;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s ease;
+    }
+
+    a:hover, a:focus {
+      color: var(--emerald);
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--forest);
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    p {
+      margin-bottom: 1.25rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* --------------------------------------------------
+       HEADER & FLAT SINGLE-LANE NAVIGATION
+    -------------------------------------------------- */
+    .site-header {
+      background-color: var(--forest);
+      border-bottom: 3px solid var(--turquoise);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.22);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1.5rem;
+      max-width: 1380px;
+      margin: 0 auto;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-link:hover .brand-name {
+      color: var(--turquoise-light);
+    }
+
+    .turtle-icon {
+      width: 36px;
+      height: 36px;
+      stroke: var(--turquoise-light);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      line-height: 1.1;
+      transition: color 0.2s ease;
+    }
+
+    .brand-kicker {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--turquoise-light);
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--turquoise-light);
+      color: #ffffff;
+      padding: 0.45rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-list {
+      display: flex;
+      list-style: none;
+      gap: 0.35rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-item a {
+      color: #f3efe6;
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 500;
+      padding: 0.45rem 0.65rem;
+      border-radius: 4px;
+      display: inline-block;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-item a:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .nav-item a.current {
+      background-color: var(--teal);
+      color: #ffffff;
+      font-weight: 600;
+      border-bottom: 3px solid var(--turquoise-light);
+      border-radius: 4px 4px 0 0;
+    }
+
+    /* --------------------------------------------------
+       PAGE HERO
+    -------------------------------------------------- */
+    .hero {
+      background: linear-gradient(135deg, var(--forest-dark) 0%, var(--teal) 100%);
+      color: #ffffff;
+      padding: 3.5rem 0 3.2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .hero-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.88rem;
+      color: var(--turquoise-light);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title {
+      font-size: 2.75rem;
+      color: #ffffff;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-lead {
+      font-size: 1.25rem;
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--paper-light);
+      line-height: 1.6;
+    }
+
+    /* --------------------------------------------------
+       FILTER CONTROLS
+    -------------------------------------------------- */
+    .filter-wrapper {
+      background-color: var(--card);
+      border-radius: 8px;
+      padding: 1.25rem 1.75rem;
+      margin: -1.75rem auto 2.5rem;
+      max-width: 880px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.75rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .filter-label {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--forest);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-right: 0.5rem;
+    }
+
+    .filter-btn {
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--forest);
+      background-color: var(--paper-light);
+      border: 1.5px solid var(--border);
+      padding: 0.5rem 1.15rem;
+      border-radius: 24px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover, .filter-btn:focus {
+      background-color: #ffffff;
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .filter-btn.active {
+      background-color: var(--forest);
+      color: #ffffff;
+      border-color: var(--forest);
+      box-shadow: 0 4px 12px rgba(20, 40, 27, 0.2);
+    }
+
+    /* --------------------------------------------------
+       GALLERY GRID & CARD STYLES
+    -------------------------------------------------- */
+    .gallery-section {
+      padding: 1rem 0 5rem;
+      flex: 1 0 auto;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .gallery-card {
+      background-color: var(--card);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--turquoise);
+    }
+
+    .gallery-img-wrap {
+      width: 100%;
+      height: 260px;
+      overflow: hidden;
+      background-color: var(--paper-light);
+      position: relative;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-card:hover .gallery-img {
+      transform: scale(1.04);
+    }
+
+    .gallery-badge {
+      position: absolute;
+      top: 0.85rem;
+      right: 0.85rem;
+      background-color: rgba(20, 40, 27, 0.85);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    .gallery-body {
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .gallery-title {
+      font-size: 1.25rem;
+      color: var(--forest);
+      margin-bottom: 0.45rem;
+      font-family: var(--font-serif);
+    }
+
+    .gallery-desc {
+      font-size: 0.98rem;
+      color: var(--ink);
+      line-height: 1.55;
+      margin-bottom: 0.85rem;
+    }
+
+    .gallery-credit {
+      font-size: 0.85rem;
+      color: var(--teal);
+      font-weight: 600;
+      font-style: italic;
+      border-top: 1px dashed var(--border);
+      padding-top: 0.6rem;
+      margin-top: auto;
+    }
+
+    /* --------------------------------------------------
+       LIGHTBOX MODAL
+    -------------------------------------------------- */
+    .lightbox-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(14, 28, 19, 0.94);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      backdrop-filter: blur(5px);
+    }
+
+    .lightbox-modal.active {
+      display: flex;
+    }
+
+    .lightbox-content {
+      max-width: 960px;
+      width: 100%;
+      background-color: var(--card);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.5);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lightbox-img-wrap {
+      width: 100%;
+      max-height: 70vh;
+      background-color: #0b140e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+
+    .lightbox-details {
+      padding: 1.5rem 2rem;
+      background-color: var(--card);
+    }
+
+    .lightbox-title {
+      font-size: 1.45rem;
+      color: var(--forest);
+      margin-bottom: 0.35rem;
+    }
+
+    .lightbox-desc {
+      font-size: 1.05rem;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .lightbox-credit {
+      font-size: 0.9rem;
+      color: var(--clay);
+      font-weight: 600;
+      font-style: italic;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background-color: var(--forest);
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .lightbox-close:hover {
+      background-color: var(--emerald);
+      transform: scale(1.08);
+    }
+
+    /* --------------------------------------------------
+       FOOTER
+    -------------------------------------------------- */
+    .site-footer {
+      background-color: var(--forest-dark);
+      color: #e3ede6;
+      padding: 4rem 0 2rem;
+      border-top: 4px solid var(--turquoise);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 2.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .footer-text {
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: #cbdad0;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col h3 {
+      font-size: 1.1rem;
+      color: var(--turquoise-light);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.2rem;
+      font-family: var(--font-sans);
+      font-weight: 600;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.6rem;
+    }
+
+    .footer-links a {
+      color: #cbdad0;
+      text-decoration: none;
+      font-size: 0.98rem;
+      transition: color 0.2s ease, padding-left 0.2s ease;
+      display: inline-block;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      padding-left: 4px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.08);
+      padding: 0.55rem 0.9rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .social-btn:hover {
+      background-color: var(--teal);
+      border-color: var(--turquoise);
+      color: #ffffff;
+    }
+
+    .social-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .footer-bottom {
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.88rem;
+      color: #a4b8ab;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .footer-bottom-links a {
+      color: #a4b8ab;
+      text-decoration: none;
+    }
+
+    .footer-bottom-links a:hover {
+      color: #ffffff;
+    }
+
+    /* --------------------------------------------------
+       RESPONSIVE BREAKPOINTS
+    -------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-toggle {
+        display: block;
+      }
+
+      .site-nav {
+        display: none;
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: var(--forest-dark);
+        border-bottom: 3px solid var(--turquoise);
+        padding: 1rem 1.5rem;
+      }
+
+      .site-nav.active {
+        display: block;
+      }
+
+      .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .nav-item {
+        width: 100%;
+      }
+
+      .nav-item a {
+        display: block;
+        width: 100%;
+        padding: 0.65rem 0.85rem;
+      }
+
+      .hero-title {
+        font-size: 2.2rem;
+      }
+
+      .hero-lead {
+        font-size: 1.15rem;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .filter-btn {
+        text-align: center;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER & FLAT SINGLE-LANE NAVIGATION -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link" aria-label="Suzanne Cottrell - Home">
+        <svg class="turtle-icon" viewBox="0 0 36 36" aria-hidden="true">
+          <ellipse cx="18" cy="6.5" rx="3" ry="3.5" />
+          <path d="M18 10 C11.5 10 9 15 9 22 C9 28 12.5 30 18 30 C23.5 30 27 28 27 22 C27 15 24.5 10 18 10 Z" />
+          <path d="M18 10 v 20" />
+          <path d="M12 16 h 12" />
+          <path d="M11 23 h 14" />
+          <path d="M10 13 C5.5 12 4 15 8 18" />
+          <path d="M26 13 C30.5 12 32 15 28 18" />
+          <path d="M11 26 C7.5 29 9 32 13 29.5" />
+          <path d="M25 26 C28.5 29 27 32 23 29.5" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Suzanne Cottrell</span>
+          <span class="brand-kicker">POET &amp; WRITER</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        Menu &#9776;
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item"><a href="about.html">About</a></li>
+          <li class="nav-item"><a href="books.html">Books</a></li>
+          <li class="nav-item"><a href="writing.html">Writing</a></li>
+          <li class="nav-item"><a href="current-project.html">Current Project</a></li>
+          <li class="nav-item"><a href="publications.html">Publications</a></li>
+          <li class="nav-item"><a href="honors.html">Honors</a></li>
+          <li class="nav-item"><a href="media.html">Media</a></li>
+          <li class="nav-item"><a href="gallery.html" class="current" aria-current="page">Gallery</a></li>
+          <li class="nav-item"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-kicker">Visual Inspirations &amp; Field Studies</div>
+      <h1 class="hero-title">Nature &amp; Wildlife Photo Gallery</h1>
+      <p class="hero-lead">
+        A visual journal of native wildlife, garden blossoms, woodland patterns, and North Carolina landscapes captured during outdoor rambles. Click any image to view in detail.
+      </p>
+    </div>
+  </section>
+
+  <!-- MAIN GALLERY CONTENT -->
+  <main class="gallery-section">
+    <div class="container">
+      
+      <!-- CATEGORY FILTER BAR -->
+      <div class="filter-wrapper" role="tablist" aria-label="Photo Categories">
+        <span class="filter-label">Filter:</span>
+        <button class="filter-btn active" data-filter="all">All Studies (13)</button>
+        <button class="filter-btn" data-filter="fauna">Wildlife &amp; Fauna (4)</button>
+        <button class="filter-btn" data-filter="flora">Flora &amp; Blooms (5)</button>
+        <button class="filter-btn" data-filter="landscape">Landscapes &amp; Seasons (4)</button>
+      </div>
+
+      <!-- GALLERY GRID -->
+      <div class="gallery-grid" id="galleryContainer">
+
+        <!-- ==================== FAUNA (4 ITEMS) ==================== -->
+
+        <!-- Turkey Vulture -->
+        <article class="gallery-card" data-category="fauna" data-img="A turkey vulture, drying his wings,in the horaltic pose, taken by Suzanne Cottrell.jpg.png" data-title="Turkey Vulture in Horaltic Pose" data-desc="A turkey vulture perched with wings outstretched to warm in the morning sunlight." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Fauna</span>
+            <img src="A turkey vulture, drying his wings,in the horaltic pose, taken by Suzanne Cottrell.jpg.png" alt="A turkey vulture drying its wings in the horaltic pose" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Turkey Vulture Drying Wings</h2>
+            <p class="gallery-desc">Perched with outspread wings in the classic horaltic pose.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- American Toad -->
+        <article class="gallery-card" data-category="fauna" data-img="An American toad.jpg" data-title="American Toad" data-desc="An American toad resting quietly in garden soil, perfectly camouflaged." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Fauna</span>
+            <img src="An American toad.jpg" alt="An American toad resting on natural soil" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">American Toad</h2>
+            <p class="gallery-desc">Quiet woodland camouflage in damp garden ground.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Opossum -->
+        <article class="gallery-card" data-category="fauna" data-img="An opossum, taken by Sara Cottrell Anderson.jpg" data-title="Virginia Opossum" data-desc="A nocturnal Virginia opossum exploring outdoor foliage." data-credit="Photo by Sara Cottrell Anderson">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Fauna</span>
+            <img src="An opossum, taken by Sara Cottrell Anderson.jpg" alt="A Virginia opossum in outdoor foliage" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Virginia Opossum</h2>
+            <p class="gallery-desc">North America's native marsupial foraging in natural cover.</p>
+            <p class="gallery-credit">Photo by Sara Cottrell Anderson</p>
+          </div>
+        </article>
+
+        <!-- Pizza Squirrel (Sara Cottrell Anderson) -->
+        <article class="gallery-card" data-category="fauna" data-img="Squirrel eating a slice of pizza, taken by Sara Cottrell Anderson, Raleigh, NC.webp" data-title="Urban Wildlife: Pizza Squirrel" data-desc="A city squirrel enjoying a slice of pizza in Raleigh, North Carolina." data-credit="Photo by Sara Cottrell Anderson (Raleigh, NC)">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Fauna</span>
+            <img src="Squirrel eating a slice of pizza, taken by Sara Cottrell Anderson, Raleigh, NC.webp" alt="An urban squirrel enjoying a slice of pizza in Raleigh, North Carolina" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Urban Wildlife: Pizza Squirrel</h2>
+            <p class="gallery-desc">Resourceful squirrel dining in Raleigh, North Carolina.</p>
+            <p class="gallery-credit">Photo by Sara Cottrell Anderson (Raleigh, NC)</p>
+          </div>
+        </article>
+
+        <!-- ==================== FLORA (5 ITEMS) ==================== -->
+
+        <!-- Lenten Rose -->
+        <article class="gallery-card" data-category="flora" data-img="A lenten rose under our cedar tree, taken by Suzanne Cottrell.jpg" data-title="Lenten Rose under Cedar Tree" data-desc="Early spring Lenten rose blooms enduring shaded winter ground." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Flora</span>
+            <img src="A lenten rose under our cedar tree, taken by Suzanne Cottrell.jpg" alt="Lenten rose blossoms blooming beneath a cedar tree" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Lenten Rose</h2>
+            <p class="gallery-desc">Quiet hellebore blossoms beneath protective cedar boughs.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Trumpet Vine -->
+        <article class="gallery-card" data-category="flora" data-img="Orange Tumpet Vine Blossoms, taken by Suzanne Cottrell.jpg" data-title="Orange Trumpet Vine Blossoms" data-desc="Vibrant native orange trumpet vine blossoms in midsummer bloom." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Flora</span>
+            <img src="Orange Tumpet Vine Blossoms, taken by Suzanne Cottrell.jpg" alt="Vibrant orange trumpet vine blossoms" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Orange Trumpet Vine</h2>
+            <p class="gallery-desc">Fiery native tubular blooms favored by hummingbirds.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Dragon's Breath Celosia -->
+        <article class="gallery-card" data-category="flora" data-img="Dragon's Breath in our front raised flower bed, taken by Suzanne Cottrell.jpg" data-title="Dragon's Breath Celosia" data-desc="Brilliant scarlet plumes of celosia in a raised garden bed." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Flora</span>
+            <img src="Dragon's Breath in our front raised flower bed, taken by Suzanne Cottrell.jpg" alt="Bright red Dragon's Breath celosia in a raised garden bed" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Dragon's Breath Celosia</h2>
+            <p class="gallery-desc">Deep crimson garden plumes glowing in late afternoon sun.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Swallowtails on Azaleas -->
+        <article class="gallery-card" data-category="flora" data-img="Swallowtail butterflies on fuchsia azaleas.webp" data-title="Swallowtails on Fuchsia Azaleas" data-desc="Swallowtail butterflies nectaring on vibrant spring azaleas." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Flora</span>
+            <img src="Swallowtail butterflies on fuchsia azaleas.webp" alt="Swallowtail butterflies nectaring on vibrant fuchsia azaleas" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Swallowtails on Azaleas</h2>
+            <p class="gallery-desc">Pollinators gathering nectar across bright spring petals.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Ripened Persimmon Fruit -->
+        <article class="gallery-card" data-category="flora" data-img="Ripened Persimmon Berries still on the tree.jpg" data-title="Ripened Persimmons on Tree" data-desc="Golden autumn persimmon berries hanging from bare branches." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Flora</span>
+            <img src="Ripened Persimmon Berries still on the tree.jpg" alt="Ripened golden persimmon fruit hanging from autumn branches" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Ripened Persimmon Fruit</h2>
+            <p class="gallery-desc">Winter sustenance awaiting frost on native woodland boughs.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- ==================== LANDSCAPES & SEASONS (4 ITEMS) ==================== -->
+
+        <!-- Jonathan Creek -->
+        <article class="gallery-card" data-category="landscape" data-img="Jonathan Creek near Maggie Valley, NC, taken by Suzanne Cottrell.jpg" data-title="Jonathan Creek (Maggie Valley, NC)" data-desc="Clear mountain waters rushing through Maggie Valley, NC." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Landscape</span>
+            <img src="Jonathan Creek near Maggie Valley, NC, taken by Suzanne Cottrell.jpg" alt="Clear rushing mountain stream of Jonathan Creek near Maggie Valley, NC" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Jonathan Creek</h2>
+            <p class="gallery-desc">Clear rushing mountain stream near Maggie Valley, NC.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Hanging Rock Waterfalls -->
+        <article class="gallery-card" data-category="landscape" data-img="Waterfalls in Hanging Rock State Park, Danbury, NC, taken by Suzanne Cottrell.webp" data-title="Hanging Rock Waterfalls (Danbury, NC)" data-desc="Cascading falls over ancient stone in Hanging Rock State Park, NC." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Landscape</span>
+            <img src="Waterfalls in Hanging Rock State Park, Danbury, NC, taken by Suzanne Cottrell.webp" alt="Cascading waterfalls over stone ledges in Hanging Rock State Park, NC" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Hanging Rock Waterfalls</h2>
+            <p class="gallery-desc">Cascading mountain water in Hanging Rock State Park, Danbury, NC.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Changing Autumn Woods -->
+        <article class="gallery-card" data-category="landscape" data-img="Changing autumn leaves, our back woods, 2026, taken by Suzanne Cottrell.jpg" data-title="Changing Autumn Woods" data-desc="Rich gold, orange, and amber leaves across the Piedmont backwoods." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Landscape</span>
+            <img src="Changing autumn leaves, our back woods, 2026, taken by Suzanne Cottrell.jpg" alt="Rich gold, orange, and amber autumn leaves in a North Carolina woodland" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Changing Autumn Woods</h2>
+            <p class="gallery-desc">Vibrant canopy transition in rural North Carolina.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+        <!-- Snow-Covered Tobacco Barn -->
+        <article class="gallery-card" data-category="landscape" data-img="Snow covered tobacco barn, taken by Suzanne Cottrell.jpg" data-title="Snow-Covered Tobacco Barn" data-desc="Historic rustic curing barn standing quietly in fresh winter snow." data-credit="Photo by Suzanne Cottrell">
+          <div class="gallery-img-wrap">
+            <span class="gallery-badge">Landscape</span>
+            <img src="Snow covered tobacco barn, taken by Suzanne Cottrell.jpg" alt="Historic rustic tobacco barn standing quietly in fresh winter snow" class="gallery-img" loading="lazy">
+          </div>
+          <div class="gallery-body">
+            <h2 class="gallery-title">Snow-Covered Tobacco Barn</h2>
+            <p class="gallery-desc">Historic rural timber architecture in winter snow.</p>
+            <p class="gallery-credit">Photo by Suzanne Cottrell</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      </div>
+      <div class="lightbox-details">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+        <p class="lightbox-credit" id="lightboxCredit"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- STANDARDIZED 4-COLUMN FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Column 1: Brand & Bio -->
+        <div class="footer-col">
+          <div class="footer-brand">
+            <svg class="turtle-icon" viewBox="0 0 36 36" aria-hidden="true" style="width: 28px; height: 28px;">
+              <ellipse cx="18" cy="6.5" rx="3" ry="3.5" />
+              <path d="M18 10 C11.5 10 9 15 9 22 C9 28 12.5 30 18 30 C23.5 30 27 28 27 22 C27 15 24.5 10 18 10 Z" />
+              <path d="M18 10 v 20" />
+              <path d="M12 16 h 12" />
+              <path d="M11 23 h 14" />
+              <path d="M10 13 C5.5 12 4 15 8 18" />
+              <path d="M26 13 C30.5 12 32 15 28 18" />
+              <path d="M11 26 C7.5 29 9 32 13 29.5" />
+              <path d="M25 26 C28.5 29 27 32 23 29.5" />
+            </svg>
+            <span class="footer-brand-name">Suzanne Cottrell</span>
+          </div>
+          <p class="footer-text">
+            Poet, writer, outdoor enthusiast, and retired teacher living in rural North Carolina. Author of three Wonder Dog Press chapbooks exploring nature, resilience, and personal reflection.
+          </p>
+        </div>
+
+        <!-- Column 2: Explore Navigation -->
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Suzanne</a></li>
+            <li><a href="books.html">Chapbooks &amp; Books</a></li>
+            <li><a href="writing.html">Selected Writing</a></li>
+            <li><a href="honors.html">Honors &amp; Awards</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Site Navigation -->
+        <div class="footer-col">
+          <h3>Site Links</h3>
+          <ul class="footer-links">
+            <li><a href="current-project.html">Current Project</a></li>
+            <li><a href="publications.html">All Publications</a></li>
+            <li><a href="media.html">Media &amp; Events</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Connect & Social -->
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <div class="social-links">
+            <a href="https://suzannecottrell.substack.com" class="social-btn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/>
+              </svg>
+              <span>Substack Newsletter</span>
+            </a>
+            <a href="https://www.linkedin.com/in/suzanne-cottrell-67b14081/" class="social-btn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="https://www.amazon.com/stores/Suzanne-Cottrell/author/B08FBJ53N4" class="social-btn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13.958 10.09c0 1.272.062 2.332-.516 3.493-.396.797-.999 1.424-1.728 1.761-.59.27-1.22.378-1.854.378-1.644 0-2.812-1.1-2.812-2.997 0-2.316 1.626-3.714 3.753-3.714.475 0 .942.054 1.385.163v-.543c0-.97-.617-1.503-1.554-1.503-.847 0-1.463.388-1.66 1.205-.044.174-.182.282-.36.282H6.944c-.201 0-.361-.173-.323-.374.378-2.029 2.14-2.898 3.864-2.898 2.054 0 3.473 1.139 3.473 3.111v1.9zm-2.043 2.029c.404-.378.657-.933.657-1.638v-.435c-.328-.109-.684-.163-1.042-.163-1.096 0-1.895.642-1.895 1.761 0 .804.509 1.27 1.217 1.27.397 0 .783-.152 1.063-.795zM21.72 19.341c-.266.337-1.673 1.619-3.954 2.457-2.282.837-4.81.652-6.902-.196-3.32-1.348-5.753-4.13-6.621-7.565-.084-.336.143-.586.479-.478 2.652.848 5.488 1.141 8.281.717 2.424-.37 4.717-1.326 6.64-2.782.247-.184.503.044.348.271-1.054 1.543-2.348 2.891-3.826 3.989 2.033.456 4.14.348 6.086-.348.337-.12.608.217.469.515z"/>
+              </svg>
+              <span>Amazon Author Page</span>
+            </a>
+            <a href="https://www.instagram.com/cottrellsuzanne/" class="social-btn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+              <span>Instagram @cottrellsuzanne</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>&copy; 2026 Suzanne Cottrell. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <span>Author Photography by Colleen Winstead</span>
+          <span>Nature Photography by Suzanne Cottrell</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VANILLA JAVASCRIPT: FILTER & LIGHTBOX -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // 1. Mobile Navigation Toggle
+      var navToggle = document.getElementById("navToggle");
+      var siteNav = document.getElementById("siteNav");
+
+      if (navToggle && siteNav) {
+        navToggle.addEventListener("click", function () {
+          var isExpanded = navToggle.getAttribute("aria-expanded") === "true";
+          navToggle.setAttribute("aria-expanded", !isExpanded);
+          siteNav.classList.toggle("active");
+        });
+      }
+
+      // 2. Category Filtering
+      var filterBtns = document.querySelectorAll(".filter-btn");
+      var cards = document.querySelectorAll(".gallery-card");
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          filterBtns.forEach(function (b) { b.classList.remove("active"); });
+          this.classList.add("active");
+
+          var filter = this.getAttribute("data-filter");
+
+          cards.forEach(function (card) {
+            var category = card.getAttribute("data-category");
+            if (filter === "all" || category === filter) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // 3. Lightbox Modal
+      var modal = document.getElementById("lightboxModal");
+      var modalImg = document.getElementById("lightboxImg");
+      var modalTitle = document.getElementById("lightboxTitle");
+      var modalDesc = document.getElementById("lightboxDesc");
+      var modalCredit = document.getElementById("lightboxCredit");
+      var closeBtn = document.getElementById("lightboxClose");
+
+      cards.forEach(function (card) {
+        card.addEventListener("click", function () {
+          var imgSrc = this.getAttribute("data-img");
+          var title = this.getAttribute("data-title");
+          var desc = this.getAttribute("data-desc");
+          var credit = this.getAttribute("data-credit");
+
+          modalImg.src = imgSrc;
+          modalImg.alt = title;
+          modalTitle.textContent = title;
+          modalDesc.textContent = desc;
+          modalCredit.textContent = credit;
+
+          modal.classList.add("active");
+          document.body.style.overflow = "hidden";
+        });
+      });
+
+      function closeModal() {
+        modal.classList.remove("active");
+        document.body.style.overflow = "auto";
+        modalImg.src = "";
+      }
+
+      if (closeBtn) {
+        closeBtn.addEventListener("click", closeModal);
+      }
+
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) {
+            closeModal();
+          }
+        });
+      }
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal && modal.classList.contains("active")) {
+          closeModal();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
