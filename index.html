@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Suzanne Cottrell | Poet, Writer, Nature Photographer</title>
 <meta name="description" content="Official website of Suzanne Cottrell, author of three poetry chapbooks and one hybrid collection of poems and stories, celebrating nature, memory, and lived experiences.">
-
 <script>
   document.documentElement.classList.add('js-enabled');
 </script>
@@ -29,16 +28,13 @@
     --focus-ring: #2e8c8a;
     --max-width: 1200px;
   }
-
   * {
     box-sizing: border-box;
   }
-
   html, body {
     margin: 0;
     padding: 0;
   }
-
   body {
     background-color: var(--paper);
     color: var(--ink);
@@ -48,41 +44,34 @@
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
-
   h1, h2, h3, h4 {
     font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", serif;
     color: var(--forest-dark);
     line-height: 1.25;
     margin: 0 0 0.6em 0;
   }
-
   p {
     margin: 0 0 1.15em 0;
     color: var(--ink-soft);
   }
-
   a {
     color: var(--teal);
     transition: color 0.2s ease;
   }
-
   a:hover,
   a:focus {
     color: var(--emerald);
   }
-
   a:focus-visible,
   button:focus-visible {
     outline: 3px solid var(--focus-ring);
     outline-offset: 2px;
   }
-
   img {
     max-width: 100%;
     height: auto;
     display: block;
   }
-
   .skip-link {
     position: absolute;
     left: 0;
@@ -93,11 +82,9 @@
     z-index: 1000;
     transition: top 0.2s ease;
   }
-
   .skip-link:focus {
     top: 0;
   }
-
   /* Header and Navigation */
   header.site-header {
     background-color: var(--forest);
@@ -106,7 +93,6 @@
     z-index: 500;
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
   }
-
   .nav-wrap {
     max-width: var(--max-width);
     margin: 0 auto;
@@ -115,7 +101,6 @@
     justify-content: space-between;
     padding: 0.9rem 1.5rem;
   }
-
   .site-logo {
     display: flex;
     align-items: center;
@@ -127,12 +112,10 @@
     text-decoration: none;
     letter-spacing: 0.02em;
   }
-
   .site-logo:hover,
   .site-logo:focus {
     color: #a8ded8;
   }
-
   .turtle-icon {
     width: 32px;
     height: 32px;
@@ -143,7 +126,6 @@
     stroke-linejoin: round;
     flex-shrink: 0;
   }
-
   .site-logo span {
     display: block;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -153,7 +135,6 @@
     color: #b7c9bb;
     margin-top: 0.15rem;
   }
-
   .menu-toggle {
     display: none;
     background: transparent;
@@ -164,7 +145,6 @@
     border-radius: 4px;
     cursor: pointer;
   }
-
   nav.main-nav ul {
     list-style: none;
     display: flex;
@@ -174,7 +154,6 @@
     margin: 0;
     padding: 0;
   }
-
   nav.main-nav a {
     color: #e9e4d6;
     text-decoration: none;
@@ -185,17 +164,14 @@
     display: inline-block;
     transition: color 0.2s ease;
   }
-
   nav.main-nav a:hover,
   nav.main-nav a:focus {
     color: #ffffff;
   }
-
   nav.main-nav a.current {
     color: #ffffff;
     font-weight: 600;
   }
-
   nav.main-nav a.current::after {
     content: "";
     position: absolute;
@@ -205,7 +181,6 @@
     height: 2px;
     background-color: var(--turquoise);
   }
-
   @media (max-width: 980px) {
     .menu-toggle {
       display: inline-block;
@@ -236,14 +211,12 @@
       flex-wrap: wrap;
     }
   }
-
   /* Hero Section */
   .hero-section {
     background: linear-gradient(135deg, var(--forest) 0%, var(--teal) 100%);
     color: #f6f2e9;
     padding: 4.5rem 1.5rem 5rem;
   }
-
   .hero-inner {
     max-width: var(--max-width);
     margin: 0 auto;
@@ -252,7 +225,6 @@
     gap: 3.5rem;
     align-items: center;
   }
-
   .hero-text .eyebrow {
     text-transform: uppercase;
     letter-spacing: 0.16em;
@@ -262,26 +234,22 @@
     margin-bottom: 0.9rem;
     display: block;
   }
-
   .hero-text h1 {
     color: #ffffff;
     font-size: 2.9rem;
     margin-bottom: 1.2rem;
   }
-
   .hero-text p {
     color: #e3ded0;
     font-size: 1.2rem;
     line-height: 1.7;
     margin-bottom: 1.8rem;
   }
-
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
   }
-
   .btn {
     display: inline-block;
     text-decoration: none;
@@ -292,31 +260,26 @@
     letter-spacing: 0.02em;
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
   }
-
   .btn-primary {
     background-color: var(--turquoise);
     color: #ffffff;
   }
-
   .btn-primary:hover,
   .btn-primary:focus {
     background-color: #247573;
     color: #ffffff;
   }
-
   .btn-secondary {
     background-color: transparent;
     color: #f6f2e9;
     border: 2px solid rgba(255,255,255,0.4);
   }
-
   .btn-secondary:hover,
   .btn-secondary:focus {
     border-color: #ffffff;
     color: #ffffff;
     background-color: rgba(255,255,255,0.08);
   }
-
   .hero-photo-card {
     background-color: rgba(255,255,255,0.06);
     border: 1px solid rgba(255,255,255,0.18);
@@ -324,7 +287,6 @@
     overflow: hidden;
     box-shadow: 0 10px 30px rgba(0,0,0,0.25);
   }
-
   .hero-photo-card img {
     width: 100%;
     height: 420px;
@@ -332,7 +294,6 @@
     object-position: center 12%;
     display: block;
   }
-
   .hero-photo-caption {
     padding: 0.9rem 1.2rem;
     font-size: 0.88rem;
@@ -340,7 +301,6 @@
     background-color: rgba(0,0,0,0.25);
     margin: 0;
   }
-
   @media (max-width: 860px) {
     .hero-inner {
       grid-template-columns: 1fr;
@@ -349,21 +309,17 @@
       height: 360px;
     }
   }
-
   /* Section Layouts */
   .section {
     padding: 4.5rem 1.5rem;
   }
-
   .section.alt {
     background-color: #ded6c2;
   }
-
   .section-inner {
     max-width: var(--max-width);
     margin: 0 auto;
   }
-
   .section-label {
     text-transform: uppercase;
     letter-spacing: 0.14em;
@@ -373,31 +329,26 @@
     margin-bottom: 0.6rem;
     display: block;
   }
-
   .section-heading {
     font-size: 2.2rem;
     max-width: 46rem;
     margin-bottom: 1rem;
   }
-
   .section-intro {
     max-width: 50rem;
     font-size: 1.18rem;
     line-height: 1.7;
     margin-bottom: 2.5rem;
   }
-
   .js-enabled .reveal {
     opacity: 0;
     transform: translateY(16px);
     transition: opacity 0.7s ease, transform 0.7s ease;
   }
-
   .js-enabled .reveal.in-view {
     opacity: 1;
     transform: translateY(0);
   }
-
   @media (prefers-reduced-motion: reduce) {
     .js-enabled .reveal {
       opacity: 1;
@@ -405,14 +356,12 @@
       transition: none;
     }
   }
-
   /* Cards Grid */
   .grid-3 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 2rem;
   }
-
   .card {
     background-color: var(--card);
     border: 1px solid var(--border-soft);
@@ -425,25 +374,32 @@
     height: 100%;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
-
   .card:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 22px rgba(0,0,0,0.1);
   }
-
   .card-img-wrap {
     width: 100%;
     height: 220px;
     background-color: #ded6c2;
     overflow: hidden;
+    position: relative;
   }
-
   .card-img-wrap img {
     width: 100%;
     height: 100%;
     object-fit: cover;
   }
-
+  /* 90-degree right rotation for vertical persimmon bark */
+  .card-img-wrap img.rotated-bark {
+    width: 220px;
+    height: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(90deg);
+    object-fit: cover;
+  }
   .card-body {
     padding: 1.5rem 1.6rem 1.8rem;
     display: flex;
@@ -451,7 +407,6 @@
     justify-content: space-between;
     flex-grow: 1;
   }
-
   .card-tag {
     text-transform: uppercase;
     font-size: 0.78rem;
@@ -461,19 +416,16 @@
     margin-bottom: 0.5rem;
     display: block;
   }
-
   .card-body h3 {
     font-size: 1.3rem;
     margin-bottom: 0.6rem;
     color: var(--forest-dark);
   }
-
   .card-body p {
     font-size: 1.05rem;
     margin-bottom: 1.2rem;
     flex-grow: 1;
   }
-
   .card-link {
     font-size: 0.98rem;
     font-weight: 600;
@@ -482,29 +434,24 @@
     align-items: center;
     gap: 0.3rem;
   }
-
   .card-link::after {
     content: " \2192";
     transition: transform 0.2s ease;
   }
-
   .card-link:hover::after {
     transform: translateX(4px);
   }
-
   /* Favorite Quote Section (Inverted Color Scheme) */
   .quote-section {
     background-color: var(--forest-dark);
     color: #f6f2e9;
     padding: 4.5rem 1.5rem;
   }
-
   .quote-wrap {
     max-width: 48rem;
     margin: 0 auto;
     text-align: center;
   }
-
   .quote-intro {
     font-size: 1.05rem;
     color: #b7c9bb;
@@ -512,7 +459,6 @@
     text-transform: uppercase;
     margin-bottom: 1.5rem;
   }
-
   blockquote.author-quote {
     font-family: Georgia, "Iowan Old Style", serif;
     font-size: 1.9rem;
@@ -521,13 +467,11 @@
     margin: 0 0 1.5rem 0;
     font-style: italic;
   }
-
   .quote-attribution {
     font-size: 1rem;
     color: #aab8ae;
     margin: 0;
   }
-
   /* Recognitions List */
   .recognition-list {
     display: grid;
@@ -535,7 +479,6 @@
     gap: 1.5rem;
     margin-top: 1.5rem;
   }
-
   .recog-card {
     background-color: var(--card);
     border: 1px solid var(--border-soft);
@@ -543,7 +486,6 @@
     padding: 1.5rem;
     border-left: 4px solid var(--turquoise);
   }
-
   .recog-year {
     font-size: 0.85rem;
     font-weight: 700;
@@ -553,24 +495,20 @@
     display: block;
     margin-bottom: 0.3rem;
   }
-
   .recog-card h3 {
     font-size: 1.15rem;
     margin-bottom: 0.4rem;
   }
-
   .recog-card p {
     font-size: 0.98rem;
     margin: 0;
   }
-
   /* Footer */
   footer.site-footer {
     background-color: var(--forest-dark);
     color: #cfd8d2;
     padding: 3.5rem 1.5rem 2.2rem;
   }
-
   .footer-inner {
     max-width: var(--max-width);
     margin: 0 auto;
@@ -578,52 +516,43 @@
     grid-template-columns: 1.3fr 1fr 1fr 1.3fr;
     gap: 2rem;
   }
-
   .footer-inner h3 {
     color: #ffffff;
     font-size: 1.2rem;
     margin-bottom: 0.8rem;
   }
-
   .footer-inner p {
     color: #aab8ae;
     font-size: 0.98rem;
   }
-
   footer.site-footer ul {
     list-style: none;
     margin: 0;
     padding: 0;
   }
-
   footer.site-footer ul li {
     margin-bottom: 0.6rem;
   }
-
   footer.site-footer a {
     color: #cfd8d2;
     text-decoration: none;
     font-size: 0.98rem;
   }
-
   footer.site-footer a:hover,
   footer.site-footer a:focus {
     color: #a8ded8;
   }
-
   .connect-list li a {
     display: flex;
     align-items: center;
     gap: 0.65rem;
   }
-
   .connect-list svg {
     flex-shrink: 0;
     width: 20px;
     height: 20px;
     fill: currentColor;
   }
-
   .footer-bottom {
     max-width: var(--max-width);
     margin: 2.5rem auto 0 auto;
@@ -632,13 +561,11 @@
     font-size: 0.9rem;
     color: #8fa093;
   }
-
   @media (max-width: 900px) {
     .footer-inner {
       grid-template-columns: 1fr 1fr;
     }
   }
-
   @media (max-width: 560px) {
     .footer-inner {
       grid-template-columns: 1fr;
@@ -647,9 +574,7 @@
 </style>
 </head>
 <body>
-
 <a class="skip-link" href="#main-content">Skip to main content</a>
-
 <header class="site-header">
   <div class="nav-wrap">
     <a href="index.html" class="site-logo">
@@ -688,15 +613,13 @@
     </nav>
   </div>
 </header>
-
 <main id="main-content">
-
   <!-- Hero Section -->
   <section class="hero-section">
     <div class="hero-inner">
       <div class="hero-text">
         <span class="eyebrow">Poet, Writer &amp; Nature Photographer</span>
-        <h1>Words rooted in the living world</h1>
+        <h1>Words rooted<br>in the living world</h1>
         <p>Suzanne Cottrell is the author of three poetry chapbooks and one hybrid collection of poems and stories. Her poetry, short fiction, and personal narratives celebrate the quiet wonder of nature, family heritage, and the enduring continuity of lived experiences.</p>
         <div class="hero-actions">
           <a href="books.html" class="btn btn-primary">Explore Her Books</a>
@@ -709,31 +632,27 @@
       </div>
     </div>
   </section>
-
   <!-- Quote Section: Color scheme inverted per author request -->
   <section class="quote-section">
     <div class="quote-wrap">
       <div class="quote-intro">A thought she returns to:</div>
       <blockquote class="author-quote">
-        &ldquo;The natural world is not a place to visit. It is home.&rdquo;
+        &ldquo;Life is not measured by the number of breaths we take, but by the moments that take our breath away.&rdquo;
       </blockquote>
       <p class="quote-attribution">Original author unknown: a favorite reflection of Suzanne's</p>
     </div>
   </section>
-
   <!-- Core Themes Section with Specific Photo Associations -->
   <section class="section">
     <div class="section-inner">
       <span class="section-label">Central Themes</span>
       <h2 class="section-heading reveal">Themes that shape her writing</h2>
       <p class="section-intro reveal">Across four books and dozens of journal appearances, Suzanne's work circles back to the restorative power of natural spaces and mindful observation.</p>
-
       <div class="grid-3">
-
-        <!-- Theme 1: Persimmon Tree Bark -->
+        <!-- Theme 1: Persimmon Tree Bark (Rotated 90 deg for vertical orientation) -->
         <article class="card reveal">
           <div class="card-img-wrap">
-            <img src="Persimmon tree bark.jpg" alt="Textured grooved bark of a persimmon tree, photographed by Suzanne Cottrell" loading="lazy">
+            <img src="Persimmon tree bark.jpg" alt="Textured grooved bark of a persimmon tree, photographed by Suzanne Cottrell" class="rotated-bark" loading="lazy">
           </div>
           <div class="card-body">
             <div>
@@ -744,7 +663,6 @@
             <a href="gallery.html" class="card-link">View in Gallery</a>
           </div>
         </article>
-
         <!-- Theme 2: Jonathan Creek near Maggie Valley -->
         <article class="card reveal">
           <div class="card-img-wrap">
@@ -759,7 +677,6 @@
             <a href="current-project.html" class="card-link">Explore Current Project</a>
           </div>
         </article>
-
         <!-- Theme 3: Loblolly Pine Bark -->
         <article class="card reveal">
           <div class="card-img-wrap">
@@ -774,96 +691,80 @@
             <a href="writing.html" class="card-link">Read Nature Writing</a>
           </div>
         </article>
-
       </div>
     </div>
   </section>
-
   <!-- Published Collections Preview -->
   <section class="section alt">
     <div class="section-inner">
       <span class="section-label">Published Work</span>
       <h2 class="section-heading reveal">Four collections of poetry &amp; prose</h2>
       <p class="section-intro reveal">Suzanne's published books encompass three themed poetry chapbooks and one comprehensive hybrid collection of poetry and short stories.</p>
-
       <div class="grid-3">
-
         <article class="card reveal">
           <div class="card-body">
             <div>
-              <span class="card-tag">Chapbook</span>
+              <span class="card-tag">Chapbooks</span>
               <h3>Gifts of the Seasons Series</h3>
-              <p>Two companion collections tracing the annual cycle: <em>Autumn and Winter</em> (2017) and <em>Spring and Summer</em> (2018), published by Finishing Line Press.</p>
+              <p>Two companion collections tracing the annual cycle: <em>Autumn and Winter</em> (2020) and <em>Spring and Summer</em> (2021), published by Kelsay Books.</p>
             </div>
             <a href="books.html" class="card-link">View Chapbooks</a>
           </div>
         </article>
-
         <article class="card reveal">
           <div class="card-body">
             <div>
               <span class="card-tag">Poetry Chapbook</span>
               <h3>Scarred Resilience</h3>
-              <p>A 2020 collection from Finishing Line Press exploring resilience in nature and the human spirit through haiku, tanka, and lyrical verse.</p>
+              <p>A 2021 collection from Kelsay Books exploring resilience in nature and the human spirit through haiku, tanka, and lyrical verse.</p>
             </div>
             <a href="books.html" class="card-link">View Scarred Resilience</a>
           </div>
         </article>
-
         <article class="card reveal">
           <div class="card-body">
             <div>
               <span class="card-tag">Hybrid Collection</span>
-              <h3>Nature Calls Outside My Window</h3>
-              <p>A hybrid volume of poems and stories celebrating outdoor encounters, praised by bestselling author Sy Montgomery.</p>
+              <h3>Nature Calls Outside My Window, A Collection of Poems and Stories</h3>
+              <p>A 2022 hybrid volume of poems and stories published by Kelsay Books celebrating outdoor encounters, praised by bestselling author Sy Montgomery.</p>
             </div>
             <a href="books.html" class="card-link">View Collection</a>
           </div>
         </article>
-
       </div>
     </div>
   </section>
-
   <!-- Recognitions & Audio Preview -->
   <section class="section">
     <div class="section-inner">
       <span class="section-label">Distinctions</span>
       <h2 class="section-heading reveal">Recognitions across a decade</h2>
       <p class="section-intro reveal">Suzanne's writing has earned broadside selections, radio broadcasts, and prize honors across the country.</p>
-
       <div class="recognition-list">
-
         <div class="recog-card reveal">
           <span class="recog-year">2026 Recognition</span>
           <h3>Earth Amulet Poetry Prize</h3>
           <p>Honorable Mention for "Abandoned" and "Storied," selected by River Paw Press.</p>
         </div>
-
         <div class="recog-card reveal">
           <span class="recog-year">2018, 2019, 2020</span>
           <h3>Poetry Leaves Broadsides</h3>
           <p>Display broadside selections for "Precision Pilots," "Ascension," and "Pearls in Flight," sponsored by the Michigan Council for Arts &amp; Cultural Affairs.</p>
         </div>
-
         <div class="recog-card reveal">
           <span class="recog-year">2018 &amp; 2019</span>
           <h3>Poetry in Plain Sight</h3>
           <p>Statewide North Carolina poster selections for "Murmuration," "Autumn Acrobats," and "Precision Pilots."</p>
         </div>
-
         <div class="recog-card reveal">
           <span class="recog-year">Audio Recording</span>
           <h3>Preserving Freedom</h3>
-          <p>Story coauthored with Deborah Forbes and recorded by Randell Jones for the 250th American Revolution Commemoration.</p>
+          <p>Story coauthored with Deborah Forbes and recorded by Randell Jones for the Personal Publishing Project.</p>
         </div>
-
       </div>
     </div>
   </section>
-
 </main>
-
 <footer class="site-footer">
   <div class="footer-inner">
     <div>
@@ -923,19 +824,15 @@
     &copy; 2026 Suzanne Cottrell. All rights reserved.
   </div>
 </footer>
-
 <script>
   (function () {
     var toggle = document.getElementById('menuToggle');
     var nav = document.getElementById('primaryNav');
-
     toggle.addEventListener('click', function () {
       var isOpen = nav.classList.toggle('is-open');
       toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
-
     var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
     if ('IntersectionObserver' in window && !prefersReducedMotion) {
       var revealElements = document.querySelectorAll('.reveal');
       var observer = new IntersectionObserver(function (entries) {
@@ -946,7 +843,6 @@
           }
         });
       }, { threshold: 0.15 });
-
       revealElements.forEach(function (el) {
         observer.observe(el);
       });
@@ -957,6 +853,5 @@
     }
   })();
 </script>
-
 </body>
 </html>
